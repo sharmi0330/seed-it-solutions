@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-16T10:18:29.745Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-18T03:57:54.126Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:18:29.746Z"
+  "lastSynced": "2026-12-18T03:57:54.127Z"
 }
