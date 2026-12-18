@@ -181,9 +181,9 @@
       ],
       "lastSolvedAt": "2026-12-18T09:52:59.000Z"
     },
-    "Q0.28": {
-      "questionId": "Q0.28",
-      "title": "Maximum of Three Numbers using Ternary",
+    "Q0.29": {
+      "questionId": "Q0.29",
+      "title": "Sort Three Integers",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -191,10 +191,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
-      "lastSolvedAt": "2026-12-18T12:58:45.480Z"
+      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T12:58:46.679Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T12:58:45.480Z"
+  "lastSynced": "2026-12-18T12:58:46.679Z"
 }
