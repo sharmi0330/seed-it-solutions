@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-9%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-9-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-10-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 9 | Math |
+| **Level 1** | 10 | Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 8 solutions
-- **PYTHON3**: 1 solution
+- **PYTHON3**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
@@ -34,9 +35,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (9 Problems)</b></summary>
+<summary><b>Level 1 (10 Problems)</b></summary>
 
-#### Math (9)
+#### Math (10)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python)
@@ -47,6 +48,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (python)
 - [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (python3)
 - [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (python)
+- [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) — `Beginner` (python3)
 
 </details>
 
