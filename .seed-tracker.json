@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:48:15.017Z",
+  "lastSynced": "2026-12-18T09:52:59.000Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -162,6 +162,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:48:15.017Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "slug": "basic-level-0-datatypes-15",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:52:59.000Z"
     }
   },
   "projects": []
