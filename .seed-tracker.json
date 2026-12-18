@@ -245,8 +245,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
       "lastSolvedAt": "2026-12-18T13:00:48.482Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T13:01:50.998Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:01:00.956Z"
+  "lastSynced": "2026-12-18T13:01:50.998Z"
 }
