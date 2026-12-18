@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:48:11.291Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -104,8 +105,26 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
       "lastSolvedAt": "2026-12-18T04:04:47.086Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "slug": "basic-level-0-datatypes-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.10-check-odd-or-even-number",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:48:11.291Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T04:04:47.086Z"
+  "projects": []
 }
