@@ -271,8 +271,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
       "lastSolvedAt": "2026-12-18T13:01:56.466Z"
+    },
+    "Q0.49": {
+      "questionId": "Q0.49",
+      "title": "Find Cartesian Quadrant of Point",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point",
+      "lastSolvedAt": "2026-12-18T13:02:04.798Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:01:56.466Z"
+  "lastSynced": "2026-12-18T13:02:04.798Z"
 }
