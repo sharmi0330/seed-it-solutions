@@ -206,8 +206,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
       "lastSolvedAt": "2026-12-18T12:59:11.349Z"
+    },
+    "Q0.43": {
+      "questionId": "Q0.43",
+      "title": "Student Pass or Fail Status",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
+      "lastSolvedAt": "2026-12-18T12:59:21.364Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T12:59:11.349Z"
+  "lastSynced": "2026-12-18T12:59:21.364Z"
 }
