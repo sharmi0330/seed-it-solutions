@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:13:37.664Z",
+  "lastSynced": "2026-12-18T09:47:39.292Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -143,6 +143,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:13:37.664Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "slug": "basic-level-0-datatypes-13-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:47:39.292Z"
     }
   },
   "projects": []
