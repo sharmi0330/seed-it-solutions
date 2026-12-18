@@ -1,0 +1,11 @@
+# Q0.32 — Odd or Even Parity Check
+
+- **Difficulty:** Easy
+- **Category:** General
+- **Level:** Level 1
+- **Language:** python
+- **Synced From:** SEEDit Mobile (https://seedit.site)
+
+## Problem
+
+Solved on SEED-IT Platform.
