@@ -284,8 +284,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point",
       "lastSolvedAt": "2026-12-18T13:02:04.798Z"
+    },
+    "Q0.45": {
+      "questionId": "Q0.45",
+      "title": "Check Vowel or Consonant",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
+      "lastSolvedAt": "2026-12-18T13:02:09.766Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:02:04.798Z"
+  "lastSynced": "2026-12-18T13:02:09.766Z"
 }
