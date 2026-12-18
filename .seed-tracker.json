@@ -232,8 +232,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
       "lastSolvedAt": "2026-12-18T12:59:34.295Z"
+    },
+    "Q0.46": {
+      "questionId": "Q0.46",
+      "title": "Classify Character Type",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
+      "lastSolvedAt": "2026-12-18T12:59:37.563Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T12:59:34.295Z"
+  "lastSynced": "2026-12-18T12:59:37.563Z"
 }
