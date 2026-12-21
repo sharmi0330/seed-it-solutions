@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T06:00:09.687Z",
+  "lastSynced": "2026-12-21T06:02:23.785Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -318,6 +318,24 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-21T06:00:09.687Z"
+    },
+    "Q1195": {
+      "questionId": "Q1195",
+      "title": "Fizz Buzz Multithreaded Problem",
+      "slug": "fizz-buzz-multithreaded",
+      "category": "Math",
+      "difficulty": "Medium",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "concurrency"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-21T06:02:23.785Z"
     }
   },
   "projects": []

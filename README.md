@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-22%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-23%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-1-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,16 +12,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 21 | General, Math |
 | **Level 2** | 1 | Strings |
+| **Topic Practice** | 1 | Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 17 solutions
-- **PYTHON3**: 5 solutions
+- **PYTHON3**: 6 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) | Topic Practice | Math | `Medium` | python3 | [View](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) |
 | 2026-12-21 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | python3 | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
 | 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
@@ -85,6 +87,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Strings (1)
 
 - [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) — `Easy` (python3)
+
+</details>
+
+<details open>
+<summary><b>Topic Practice (1 Problem)</b></summary>
+
+#### Math (1)
+
+- [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) — `Medium` (python3)
 
 </details>
 
