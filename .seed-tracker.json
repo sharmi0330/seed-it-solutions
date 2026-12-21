@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-21T06:00:09.687Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -297,8 +298,27 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T13:02:09.766Z"
+    },
+    "Q412": {
+      "questionId": "Q412",
+      "title": "Fizz Buzz Problem",
+      "slug": "fizz-buzz",
+      "category": "Strings",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "string",
+        "simulation"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Strings/Q412-fizz-buzz-problem",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-21T06:00:09.687Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T13:02:14.725Z"
+  "projects": []
 }
