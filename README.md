@@ -15,8 +15,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-22 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-22 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) |
+| 2026-12-22 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-21 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
 | 2026-12-21 | [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) | Practice | Math | `Medium` | code | [View](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) |
 | 2026-12-21 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | code | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
