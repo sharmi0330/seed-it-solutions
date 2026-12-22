@@ -1,31 +1,24 @@
 # SEED-IT Problem Solving Portfolio
 
-Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seed-it.com).
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seedit.site).
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-24%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-1-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
-
-## Progress by Level
-
-| Level / Track | Solved Problems | Categories Covered |
-| :--- | :---: | :--- |
-| **Level 1** | 22 | General, Math |
-| **Level 2** | 1 | Strings |
-| **Topic Practice** | 1 | Math |
+![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-11-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-1-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 17 solutions
-- **PYTHON3**: 7 solutions
+- **PYTHON**: 18 solutions
+- **CODE**: 7 solutions
 
 ## Recent Activity
 
-| Date | Problem | Level | Category | Difficulty | Languages | Solution |
+| Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-21 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
-| 2026-12-21 | [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) | Topic Practice | Math | `Medium` | python3 | [View](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) |
-| 2026-12-21 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | python3 | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
+| 2026-12-22 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) |
+| 2026-12-21 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
+| 2026-12-21 | [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) | Practice | Math | `Medium` | code | [View](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) |
+| 2026-12-21 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | code | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
 | 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) |
@@ -35,10 +28,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.46-classify-character-type) |
 | 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
-| 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
-| 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
-| 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
-| 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
+| 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
+| 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
+| 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
+| 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-16 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
@@ -48,58 +41,48 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
-## Problem Index by Level & Category
+## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (22 Problems)</b></summary>
+<summary><b>Level 1 (23 Problems)</b></summary>
 
-#### General (9)
-
-- [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) — `Easy` (python)
-- [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) — `Easy` (python)
-- [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) — `Easy` (python)
-- [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) — `Easy` (python)
-- [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) — `Easy` (python)
-- [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) — `Easy` (python)
-- [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) — `Easy` (python)
-- [Q0.46 - Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) — `Easy` (python)
-- [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) — `Easy` (python)
-
-#### Math (13)
-
-- [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
-- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python)
-- [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (python)
-- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (python)
-- [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) — `Beginner` (python)
-- [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) — `Beginner` (python)
-- [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (python)
-- [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (python3)
-- [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (python)
-- [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) — `Beginner` (python3)
-- [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) — `Beginner` (python3)
-- [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) — `Beginner` (python3)
-- [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) — `Beginner` (python3)
+- [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
+- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · python
+- [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · python
+- [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · python
+- [Q0.5 — Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) `Beginner` · python
+- [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · python
+- [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) `Beginner` · python
+- [Q0.10 — Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) `Beginner` · code
+- [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · python
+- [Q0.12 — Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) `Beginner` · code
+- [Q0.14 — ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) `Beginner` · code
+- [Q0.15 — Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) `Beginner` · code
+- [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · python
+- [Q0.29 — Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) `Easy` · python
+- [Q0.32 — Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) `Easy` · python
+- [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · python
+- [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · python
+- [Q0.44 — Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) `Easy` · python
+- [Q0.45 — Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) `Easy` · python
+- [Q0.46 — Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) `Easy` · python
+- [Q0.49 — Find Cartesian Quadrant of Point](./Problems/Level-1/General/Q0.49-find-cartesian-quadrant-of-point) `Easy` · python
+- [Q0.55 — Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) `Beginner` · code
+- [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · python
 
 </details>
 
 <details open>
 <summary><b>Level 2 (1 Problem)</b></summary>
 
-#### Strings (1)
-
-- [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) — `Easy` (python3)
+- [Q412 — Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) `Easy` · code
 
 </details>
 
 <details open>
 <summary><b>Topic Practice (1 Problem)</b></summary>
 
-#### Math (1)
-
-- [Q1195 - Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) — `Medium` (python3)
+- [Q1195 — Fizz Buzz Multithreaded Problem](./Problems/Topic-Practice/Math/Q1195-fizz-buzz-multithreaded-problem) `Medium` · code
 
 </details>
 
----
-*Maintained automatically by SEED-IT GitHub Sync.*
