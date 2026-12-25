@@ -433,9 +433,9 @@
       "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
       "lastSolvedAt": "2026-12-24T16:31:35.691Z"
     },
-    "Q0.179": {
-      "questionId": "Q0.179",
-      "title": "Frequency of Each Digit in a Number",
+    "Q0.177": {
+      "questionId": "Q0.177",
+      "title": "Print First and Last Digits of a Number",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -443,10 +443,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
-      "lastSolvedAt": "2026-12-25T17:09:55.994Z"
+      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
+      "lastSolvedAt": "2026-12-25T17:09:57.537Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T17:09:55.994Z"
+  "lastSynced": "2026-12-25T17:09:57.537Z"
 }
