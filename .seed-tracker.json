@@ -497,8 +497,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2026-12-25T17:11:16.215Z"
+    },
+    "Q0.278": {
+      "questionId": "Q0.278",
+      "title": "Reverse Odd Length Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
+      "lastSolvedAt": "2026-12-28T17:36:44.936Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T17:11:16.215Z"
+  "lastSynced": "2026-12-28T17:36:44.936Z"
 }
