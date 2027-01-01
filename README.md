@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-37%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-1-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-24-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-1-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 30 solutions
+- **PYTHON**: 31 solutions
 - **CODE**: 7 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-31 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-25 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/General/Q0.46-classify-character-type) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.46-classify-character-type) |
-| 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (35 Problems)</b></summary>
+<summary><b>Level 1 (36 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · python
@@ -80,6 +80,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.269 — Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
+- [Q0.321 — Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) `Easy` · python
 - [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · python
 
 </details>
